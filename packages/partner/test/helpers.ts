@@ -1,5 +1,5 @@
 import { env, applyD1Migrations, createExecutionContext } from 'cloudflare:test'
-import type { D1Migration } from '@cloudflare/vitest-pool-workers'
+import type { D1Migration } from '@cloudflare/vitest-plugin'
 import worker from '../src/index'
 import type { Bindings } from '../src/types'
 

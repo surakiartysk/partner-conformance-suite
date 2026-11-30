@@ -168,7 +168,8 @@ store them this way.
 Every property worth testing here lives at the database: that two redemptions
 cannot both succeed, that a reference is unique, that a transaction reverses
 once. A mock of D1 would return whatever the test told it to and prove none of
-that. The tests run in workerd through `@cloudflare/vitest-pool-workers`, call
+that. The tests run in workerd through `@cloudflare/vitest-plugin` (named
+`@cloudflare/vitest-pool-workers` until Cloudflare renamed it in 2026), call
 the Worker's own `fetch`, and use a real local D1.
 
 **Cost.** Storage is shared within a test file, so every test provisions its own
