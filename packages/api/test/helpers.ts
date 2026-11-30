@@ -1,5 +1,5 @@
 import { env, applyD1Migrations, createExecutionContext } from 'cloudflare:test'
-import type { D1Migration } from '@cloudflare/vitest-pool-workers'
+import type { D1Migration } from '@cloudflare/vitest-plugin'
 import { app as partner } from '../../partner/src/app'
 import { newSecret } from '../src/runner/signing'
 import type { Target } from '../src/runner/execute'
